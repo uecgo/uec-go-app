@@ -18,7 +18,6 @@ The app aims to improve study efficiency by offering structured notes and educat
 UEC Go respects user privacy.
 
 The application does not collect personal data without user consent.
-Any data collected is used only to improve app functionality and user experience.
 
 We do not sell, trade, or share user information with third parties.
 
